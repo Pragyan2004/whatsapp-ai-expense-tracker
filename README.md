@@ -300,6 +300,3 @@ The tests use a temporary folder and send no WhatsApp messages. Gemini is replac
 - Command names and bank labels are fixed in the code.
 - Voice notes and receipt photos have not yet been verified against the live Gemini API.
 
-## License
-
-MIT
