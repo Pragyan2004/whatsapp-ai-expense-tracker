@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Excel files (user data)
+expenses.xlsx
+balances.json
+budgets.json
+backups/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.corrupt-*
+*.tmp
+*.tmp.xlsx
+accounts.json
+accounts.json
+limits.json
+recurring.json
+loans.json
+targets.json
+prefs.json
+
+# Safety net: never commit data, secrets or local settings
+*.xlsx
+*.csv
+*.json
+.env*
+!.env.example
+.claude/
+*.pem
+*.key
